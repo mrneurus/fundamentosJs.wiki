@@ -50,7 +50,7 @@ En el Backen-end  tenemos :
 
 ## Los Fundamentos
 
-- <a href="Variables.md">Variables</a>
+- <a href="/Variables.md">Variables</a>
 
 <!-- - <a href="https://github.com/mrneurus/fundamentosJs/blob/master/strings/strings.md">Strings</a>
 
