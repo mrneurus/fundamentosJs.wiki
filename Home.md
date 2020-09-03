@@ -52,7 +52,7 @@ En el Backen-end  tenemos :
 
 - <a href="./Variables">Variables</a>
 
-<!-- - <a href="https://github.com/mrneurus/fundamentosJs/blob/master/strings/strings.md">Strings</a>
+- <a href="./Strings.md">Strings</a>
 
-- <a href="https://github.com/mrneurus/fundamentosJs/blob/master/numbers/numbers.md">Numbers</a>
- -->
+- <a href="./Numbers.md">Numbers</a>
+
